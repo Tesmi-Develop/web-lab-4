@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Самые быстрые автомобили</title>
+    <link href="CSS/bootstrap.min.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark mb-3">
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Список быстрых автомобилей</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Chiron Super</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Заглушка</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Галерея -->
+        <div class="row g-2 mb-3">
+            <div class="col-12 col-md-3 d-flex flex-column gap-2">
+                <div class="ratio ratio-4x3 flex-fill">
+                    <img src="car_images/Aston_Martin_Valkyrie.png" class="w-100 h-100 rounded object-fit-cover" alt="Aston Martin Valkyrie">
+                </div>
+                <div class="ratio ratio-4x3 flex-fill">
+                    <img src="car_images/Bugatti_Chiron_Super_Sport.jpg" class="w-100 h-100 rounded object-fit-cover" alt="Bugatti Chiron Super Sport">
+                </div>
+            </div>
+            <div class="col-12 col-md-9">
+                <div class="row g-2">
+                    <div class="col-12 col-md-6">
+                        <div class="ratio ratio-4x3">
+                            <img src="car_images/Koenigsegg_Jesko_Absolut.jpg" class="w-100 h-100 rounded object-fit-cover" alt="Koenigsegg Jesko Absolut">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="ratio ratio-4x3">
+                            <img src="car_images/Hennessey_Venom_F5.png" class="w-100 h-100 rounded object-fit-cover" alt="Hennessey Venom F5">
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="ratio ratio-21x9">
+                            <img src="car_images/Ferrari_SF90_Stradale.png" class="w-100 h-100 rounded object-fit-cover" alt="Ferrari SF90 Stradale">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Портреты автомобилей -->
+        <section class="row g-4 text-center mb-5">
+            <div class="col-12 col-md-4">
+                <div class="w-25 mx-auto ratio ratio-1x1 rounded-circle overflow-hidden mb-2">
+                    <img src="car_images/Jesko_Absolut.jpg" class="object-fit-cover" alt="Koenigsegg Jesko Absolut">
+                </div>
+                <h1 class="h5">Jesko Absolut</h1>
+                <p class="text-body-secondary">Koenigsegg</p>
+                <a href="index.html" class="btn btn-primary">Подробнее»</a>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="w-25 mx-auto ratio ratio-1x1 rounded-circle overflow-hidden mb-2">
+                    <img src="car_images/Aston_Martin_Valkyrie.png" class="object-fit-cover" alt="Aston Martin Valkyrie">
+                </div>
+                <h1 class="h5">Valkyrie</h1>
+                <p class="text-body-secondary">Aston Martin</p>
+                <a href="index.html" class="btn btn-primary">Подробнее»</a>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="w-25 mx-auto ratio ratio-1x1 rounded-circle overflow-hidden mb-2">
+                    <img src="car_images/Bugatti_Chiron_Super_Sport.jpg" class="object-fit-cover" alt="Bugatti Chiron Super Sport">
+                </div>
+                <h1 class="h5">Chiron Super Sport</h1>
+                <p class="text-body-secondary">Bugatti</p>
+                <a href="index.html" class="btn btn-primary">Подробнее»</a>
+            </div>
+        </section>
+
+        <!-- Карточки автомобилей -->
+        <div class="mb-4">
+            <div class="row g-4 mb-4">
+                <article class="col-12 col-lg-4">
+                    <h1 class="h6 text-center">Rimac Nevera</h1>
+                    <p class="small mb-1">Электрический гиперкар нового поколения из Хорватии. Четыре независимых электромотора суммарно выдают 1914 л.с., обеспечивая молниеносный разгон до 100 км/ч всего за 1.81 секунды.</p>
+                    <a href="index.html" class="d-block text-end">Подробнее»</a>
+                </article>
+
+                <article class="col-12 col-lg-4">
+                    <div class="row">
+                        <div class="col-7">
+                            <h1 class="h6 text-end">Lamborghini Revuelto</h1>
+                            <p class="small mb-1">Первый гибридный гиперкар сочетает в себе атмосферный V12 объемом 6.5 литра и три электродвигателя, обеспечивая разгон до 100 км/ч за 2.5 секунды.</p>
+                            <a href="index.html" class="d-block text-end">Подробнее»</a>
+                        </div>
+                        <div class="col-5">
+                            <img src="car_images/Lamborghini_Revuelto.png" class="w-100 h-100 object-fit-cover rounded" alt="Lamborghini Revuelto">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-12 col-lg-4">
+                    <div class="row">
+                        <div class="col-5">
+                            <img src="car_images/Ferrari_SF90_Stradale.png" class="w-100 h-100 object-fit-cover rounded" alt="Ferrari SF90 Stradale">
+                        </div>
+                        <div class="col-7">
+                            <h1 class="h6">Ferrari SF90 Stradale</h1>
+                            <p class="small mb-1">Турбированный V8 в связке с тремя электромоторами выжимает 1000 л.с., разгоняя автомобиль до сотни всего за 2.5 секунды.</p>
+                            <a href="index.html" class="d-block">Подробнее»</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="row g-4 mb-4">
+                <article class="col-12 col-lg-4">
+                    <div class="row">
+                        <div class="col-7">
+                            <h1 class="h6 text-end">Porsche 911 GT3 RS</h1>
+                            <p class="small mb-1">Обладает активной аэродинамикой с системой DRS, атмосферным 4-литровым оппозитным мотором и феноменальной управляемостью.</p>
+                            <a href="index.html" class="d-block text-end">Подробнее»</a>
+                        </div>
+                        <div class="col-5">
+                            <img src="car_images/Porsche_911_GT3_RS.png" class="w-100 h-100 object-fit-cover rounded" alt="Porsche 911 GT3 RS">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-12 col-lg-4">
+                    <h1 class="h6 text-center">Hennessey Venom F5</h1>
+                    <p class="small mb-1">Американский гиперкар, спроектированный с одной главной целью — преодолеть рубеж скорости в 500 км/ч. Оснащен 6.6-литровым двигателем V8 с двойным турбонаддувом «Fury», выдающим 1817 лошадиных сил.</p>
+                    <a href="index.html" class="d-block text-end">Подробнее»</a>
+                </article>
+
+                <article class="col-12 col-lg-4">
+                    <div class="row">
+                        <div class="col-5">
+                            <img src="car_images/Mercedes_AMG_ONE.png" class="w-100 h-100 object-fit-cover rounded" alt="Mercedes AMG ONE">
+                        </div>
+                        <div class="col-7">
+                            <h1 class="h6">Mercedes AMG ONE</h1>
+                            <p class="small mb-1">Гибридная установка объединяет 1.6-литровый турбомотор и четыре электромотора, суммарно развивая 1049 л.с.</p>
+                            <a href="index.html" class="d-block">Подробнее»</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="row g-4">
+                <article class="col-12 col-lg-4">
+                    <div class="row">
+                        <div class="col-5">
+                            <img src="car_images/Koenigsegg_Jesko_Absolut.jpg" class="w-100 h-100 object-fit-cover rounded" alt="Koenigsegg Jesko Absolut">
+                        </div>
+                        <div class="col-7">
+                            <h1 class="h6">Koenigsegg Jesko Absolut</h1>
+                            <p class="small mb-1">Шведский гиперкар оснащен 5,0-литровым двигателем V8 с двойным турбонаддувом, развивающим до 1600 лошадиных сил на топливе E85.</p>
+                            <a href="index.html" class="d-block">Подробнее»</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-12 col-lg-4">
+                    <h1 class="h6 text-center">Aston Martin Valkyrie</h1>
+                    <p class="small mb-1">Оснащен атмосферным двигателем V12 объемом 6.5 литра и продвинутой аэродинамикой, создающей колоссальную прижимную силу.</p>
+                    <a href="index.html" class="d-block text-end">Подробнее»</a>
+                </article>
+
+                <article class="col-12 col-lg-4">
+                    <h1 class="h6 text-center">McLaren Speedtail</h1>
+                    <p class="small mb-1">Гибридная установка мощностью 1070 л.с. и обтекаемый аэродинамичный каплевидный кузов позволяют ему развивать скорость до 403 км/ч.</p>
+                    <a href="index.html" class="d-block text-end">Подробнее»</a>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-4">
+        2026. Б9124-09.03.04(5) Барсуков И. Л.
+    </footer>
+</body>
+</html>
